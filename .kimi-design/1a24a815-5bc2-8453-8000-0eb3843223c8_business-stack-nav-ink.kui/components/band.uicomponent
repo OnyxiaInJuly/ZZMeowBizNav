@@ -1,0 +1,95 @@
+id: band
+name: 层级带
+
+expose:
+  no: {node: band.no, field: content}
+  title: {node: band.name, field: content}
+  en: {node: band.en, field: content}
+  desc: {node: band.desc, field: content}
+
+root:
+  id: band.root
+  type: frame
+  size: [fill, 128]
+  fill: $surface.band
+  layout: {type: free}
+  children:
+    - id: band.bar
+      type: rect
+      position: [0, 0]
+      size: [4, fill]
+      fill: $brand.blue
+      visible: false
+    - id: band.inner
+      type: frame
+      position: [0, 0]
+      size: [fill, fill]
+      layout: {type: flex, direction: row, alignItems: center, gap: 40, padding: [0, 48]}
+      children:
+        - id: band.no
+          type: text
+          size: [hug, hug]
+          fontFamily: Geist Mono
+          fontSize: 22
+          fontWeight: 700
+          color: $brand.ink
+          content: L00
+        - id: band.namecol
+          type: frame
+          size: [300, hug]
+          layout: {type: flex, direction: column, gap: 8}
+          children:
+            - id: band.name
+              type: text
+              size: [hug, hug]
+              fontFamily: {latin: Inter, ea: MiSans}
+              fontSize: 32
+              lineHeight: 40
+              fontWeight: 600
+              color: $brand.ink
+              content: 层级名
+            - id: band.en
+              type: text
+              size: [hug, hug]
+              fontFamily: Geist Mono
+              fontSize: 13
+              letterSpacing: 3
+              color: $text.secondary
+              content: LAYER
+        - id: band.desc
+          type: text
+          size: [fill, hug]
+          fontFamily: {latin: Inter, ea: MiSans}
+          fontSize: 19
+          color: $text.secondary
+          maxLines: 1
+          textOverflow: ellipsis
+          content: 一句话说明
+        - id: band.enter
+          type: text
+          size: [hug, hug]
+          fontFamily: {latin: Inter, ea: MiSans}
+          fontSize: 18
+          fontWeight: 600
+          color: $brand.ink
+          content: 进入
+        - id: band.arrow
+          type: line
+          size: [26, 0]
+          stroke: {color: $brand.ink, width: 2, cap: [butt, arrow]}
+
+variants:
+  current:
+    true:
+      band.bar: {visible: true}
+      band.no: {color: $brand.blue}
+      band.enter: {color: $brand.blue}
+      band.arrow: {stroke: {color: $brand.blue, width: 2, cap: [butt, arrow]}}
+  theme:
+    dark:
+      band.root:
+        fill: "#FFFFFF0D"
+        stroke: {color: "#00000000", width: [0, 0, 1, 0], alignment: inside}
+      band.name: {color: "#FFFFFF"}
+      band.en: {color: "#9A9AA0"}
+      band.desc: {color: "#9A9AA0"}

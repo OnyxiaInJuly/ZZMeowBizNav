@@ -1,0 +1,73 @@
+id: solution-card
+name: 方案卡片
+
+expose:
+  no: {node: card.no, field: content}
+  title: {node: card.name, field: content}
+  en: {node: card.en, field: content}
+  desc: {node: card.desc, field: content}
+
+root:
+  id: card.root
+  type: frame
+  size: [fill, fill]
+  fill: "#FFFFFF"
+  stroke: {color: $line.default, width: 1, alignment: inside}
+  layout: {type: free}
+  children:
+    - id: card.bar
+      type: rect
+      position: [0, 0]
+      size: [fill, 3]
+      fill: $brand.blue
+      visible: false
+    - id: card.inner
+      type: frame
+      position: [0, 0]
+      size: [fill, fill]
+      layout: {type: flex, direction: column, gap: 14, padding: 36}
+      children:
+        - id: card.head
+          type: frame
+          size: [fill, hug]
+          layout: {type: flex, direction: row, gap: 20, alignItems: baseline}
+          children:
+            - id: card.no
+              type: text
+              size: [hug, hug]
+              fontFamily: Geist Mono
+              fontSize: 15
+              color: $text.secondary
+              content: "01."
+            - id: card.name
+              type: text
+              size: [hug, hug]
+              fontFamily: {latin: Inter, ea: MiSans}
+              fontSize: 28
+              lineHeight: 38
+              fontWeight: 600
+              color: $brand.ink
+              content: 方案名称
+        - id: card.en
+          type: text
+          size: [hug, hug]
+          fontFamily: Geist Mono
+          fontSize: 13
+          letterSpacing: 3
+          color: $text.secondary
+          content: SOLUTION
+        - id: card.desc
+          type: text
+          size: [fill, hug]
+          fontFamily: {latin: Inter, ea: MiSans}
+          fontSize: 17
+          lineHeight: 28
+          color: $text.secondary
+          margin: [10, 0, 0, 0]
+          content: 方案描述
+
+variants:
+  recommended:
+    true:
+      card.bar: {visible: true}
+      card.no: {color: $brand.blue}

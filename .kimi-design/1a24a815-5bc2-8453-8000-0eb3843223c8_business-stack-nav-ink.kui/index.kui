@@ -1,0 +1,49 @@
+version: v1
+name: 分层业务导航 · 墨韵版
+
+tokens:
+  brand.blue:
+    type: color
+    values: "#4D6BFE"
+  brand.ink:
+    type: color
+    values: "#0A0A0A"
+  surface.base:
+    type: color
+    values: "#FFFFFF"
+  surface.band:
+    type: color
+    values: "#F5F5F7"
+  surface.current:
+    type: color
+    values: "#EEF1FF"
+  text.secondary:
+    type: color
+    values: "#6E6E73"
+  line.default:
+    type: color
+    values: "#E3E3E6"
+  dark.link:
+    type: color
+    values: "#8FA4FF"
+  dark.line:
+    type: color
+    values: "#2A2A2E"
+
+customFonts:
+  - {
+      family: MiSans,
+      src: "https://statics.kimi.ai/neo-design-static/p-font/MiSans.ttf"
+    }
+  - {
+      family: 思源宋体,
+      src: "https://statics.kimi.ai/neo-design-static/p-font/思源宋体.ttf"
+    }
+  - { family: Inter, src: "https://fonts.googleapis.com/css2?family=Inter" }
+  - {
+      family: Geist Mono,
+      src: "https://fonts.googleapis.com/css2?family=Geist+Mono"
+    }
+
+pages:
+  - pages/stack.uipage

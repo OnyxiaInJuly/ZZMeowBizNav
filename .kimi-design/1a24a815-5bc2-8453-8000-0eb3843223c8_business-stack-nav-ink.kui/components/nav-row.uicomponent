@@ -1,0 +1,54 @@
+id: nav-row
+name: 导航行
+
+expose:
+  no: {node: row.no, field: content}
+  title: {node: row.title, field: content}
+  desc: {node: row.desc, field: content}
+
+root:
+  id: row.root
+  type: frame
+  size: [fill, 112]
+  layout: {type: flex, direction: row, alignItems: center, gap: 36, padding: [0, 12]}
+  children:
+    - id: row.no
+      type: text
+      size: [48, hug]
+      fontFamily: Geist Mono
+      fontSize: 16
+      color: $text.secondary
+      content: "01."
+    - id: row.title
+      type: text
+      size: [240, hug]
+      fontFamily: {latin: Inter, ea: MiSans}
+      fontSize: 25
+      lineHeight: 34
+      fontWeight: 600
+      color: $brand.ink
+      content: 子项名称
+    - id: row.desc
+      type: text
+      size: [fill, hug]
+      fontFamily: {latin: Inter, ea: MiSans}
+      fontSize: 17
+      lineHeight: 28
+      color: $text.secondary
+      maxLines: 2
+      textOverflow: ellipsis
+      content: 一行描述
+    - id: row.arrow
+      type: line
+      size: [24, 0]
+      stroke: {color: $brand.ink, width: 2, cap: [butt, arrow]}
+
+variants:
+  size:
+    tall: {row.root: {size: [fill, 160]}}
+  theme:
+    dark:
+      row.title: {color: "#FFFFFF"}
+      row.desc: {color: "#9A9AA0"}
+      row.no: {color: "#9A9AA0"}
+      row.arrow: {stroke: {color: $dark.link, width: 2, cap: [butt, arrow]}}

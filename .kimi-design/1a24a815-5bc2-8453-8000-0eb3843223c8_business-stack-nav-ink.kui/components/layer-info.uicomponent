@@ -1,0 +1,73 @@
+id: layer-info
+name: 层级信息栏
+
+expose:
+  no: {node: info.no, field: content}
+  title: {node: info.name, field: content}
+  en: {node: info.en, field: content}
+  desc: {node: info.desc, field: content}
+  depth: {node: info.depth, field: content}
+
+root:
+  id: info.root
+  type: frame
+  size: [480, hug]
+  layout: {type: flex, direction: column, gap: 20}
+  children:
+    - id: info.no
+      type: text
+      size: [hug, hug]
+      fontFamily: Geist Mono
+      fontSize: 104
+      lineHeight: 112
+      fontWeight: 700
+      color: $brand.blue
+      content: L01
+    - id: info.name
+      type: text
+      size: [hug, hug]
+      fontFamily: {latin: Inter, ea: MiSans}
+      fontSize: 46
+      lineHeight: 58
+      fontWeight: 600
+      color: $brand.ink
+      margin: [8, 0, 0, 0]
+      content: 层级名
+    - id: info.en
+      type: text
+      size: [hug, hug]
+      fontFamily: Geist Mono
+      fontSize: 15
+      letterSpacing: 3
+      color: $text.secondary
+      content: LAYER
+    - id: info.divider
+      type: rect
+      size: [fill, 1]
+      fill: $line.default
+      margin: [16, 0, 8, 0]
+    - id: info.desc
+      type: text
+      size: [fill, hug]
+      fontFamily: {latin: Inter, ea: MiSans}
+      fontSize: 20
+      lineHeight: 34
+      color: $text.secondary
+      content: 定位说明
+    - id: info.depth
+      type: text
+      size: [hug, hug]
+      fontFamily: Geist Mono
+      fontSize: 14
+      letterSpacing: 2
+      color: $text.secondary
+      margin: [24, 0, 0, 0]
+      content: DEPTH 01 / 05
+
+variants:
+  theme:
+    dark:
+      info.no: {color: $dark.link}
+      info.name: {color: "#FFFFFF"}
+      info.desc: {color: "#9A9AA0"}
+      info.divider: {fill: $dark.line}
