@@ -17,7 +17,7 @@ export default function LayerScreen({ id, layer, onHome, onItemClick, theme = 'l
         </div>
         <div className={`layer-brand ${isDark ? 'layer-brand-dark' : ''}`}>
           <div className="layer-brand-mark" />
-          <span className="layer-brand-text">ZaZaMewo</span>
+          <span className="layer-brand-text">ZaZaMeow</span>
         </div>
       </div>
 

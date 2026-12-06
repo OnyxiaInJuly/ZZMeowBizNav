@@ -9,7 +9,7 @@ export default function Overview({ onNavigate }) {
       <div className="overview-header">
         <div className="overview-brand">
           <div className="overview-brand-mark" />
-          <span className="overview-brand-text">ZaZaMewo</span>
+          <span className="overview-brand-text">ZaZaMeow</span>
         </div>
         <span className="overview-meta">SOLUTION STACK / 2025</span>
       </div>

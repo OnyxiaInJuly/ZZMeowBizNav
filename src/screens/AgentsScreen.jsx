@@ -15,7 +15,7 @@ export default function AgentsScreen({ onHome, onBack }) {
         </div>
         <div className="layer-brand">
           <div className="layer-brand-mark" />
-          <span className="layer-brand-text">ZaZaMewo</span>
+          <span className="layer-brand-text">ZaZaMeow</span>
         </div>
       </div>
 
