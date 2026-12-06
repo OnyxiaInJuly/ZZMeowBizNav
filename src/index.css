@@ -33,7 +33,6 @@
 html, body, #root {
   width: 100%;
   height: 100%;
-  overflow: hidden;
 }
 
 body {
@@ -55,8 +54,9 @@ body {
   position: absolute;
   inset: 0;
   width: 100%;
-  height: 100%;
-  overflow: hidden;
+  min-height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
 }
 
 /* Transitions */
@@ -366,7 +366,7 @@ body {
 /* Overview Screen */
 .overview-screen {
   width: 100%;
-  height: 100%;
+  min-height: 100%;
   background: var(--brand-ink);
   color: #FFFFFF;
   position: relative;
@@ -480,7 +480,7 @@ body {
 /* Layer Screen */
 .layer-screen {
   width: 100%;
-  height: 100%;
+  min-height: 100%;
   background: var(--surface-base);
   position: relative;
   display: flex;
@@ -632,7 +632,7 @@ body {
 /* Agents Screen */
 .agents-screen {
   width: 100%;
-  height: 100%;
+  min-height: 100%;
   background: var(--surface-base);
   position: relative;
   display: flex;
