@@ -1,8 +1,15 @@
 import { useState } from 'react';
+import useIsMobile from './hooks/useIsMobile';
+
 import Overview from './screens/Overview';
 import LayerScreen from './screens/LayerScreen';
 import FinanceScreen from './screens/FinanceScreen';
 import AgentsScreen from './screens/AgentsScreen';
+
+import MobileOverview from './screens/mobile/MobileOverview';
+import MobileLayerScreen from './screens/mobile/MobileLayerScreen';
+import MobileFinanceScreen from './screens/mobile/MobileFinanceScreen';
+import MobileAgentsScreen from './screens/mobile/MobileAgentsScreen';
 
 const layers = {
   l1: {
@@ -83,6 +90,7 @@ const layers = {
 };
 
 function App() {
+  const isMobile = useIsMobile();
   const [screen, setScreen] = useState('overview');
   const [transition, setTransition] = useState('');
   const [prevScreen, setPrevScreen] = useState(null);
@@ -109,6 +117,27 @@ function App() {
   };
 
   const renderScreen = (key) => {
+    if (isMobile) {
+      switch (key) {
+        case 'overview':
+          return <MobileOverview onNavigate={navigate} />;
+        case 'finance':
+          return <MobileFinanceScreen onHome={() => goBack('overview')} onBack={() => goBack('l1')} />;
+        case 'agents':
+          return <MobileAgentsScreen onHome={() => goBack('overview')} onBack={() => goBack('l2')} />;
+        default:
+          return (
+            <MobileLayerScreen
+              id={key}
+              layer={layers[key]}
+              theme={key === 'l5' ? 'dark' : 'light'}
+              onHome={() => goBack('overview')}
+              onItemClick={navigate}
+            />
+          );
+      }
+    }
+
     switch (key) {
       case 'overview':
         return <Overview onNavigate={navigate} />;

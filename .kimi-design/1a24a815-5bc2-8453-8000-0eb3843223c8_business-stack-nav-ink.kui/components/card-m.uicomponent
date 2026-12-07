@@ -1,0 +1,54 @@
+id: card-m
+name: 移动端方案卡片
+
+expose:
+  no: {node: cardm.no, field: content}
+  title: {node: cardm.name, field: content}
+  en: {node: cardm.en, field: content}
+  desc: {node: cardm.desc, field: content}
+
+root:
+  id: cardm.root
+  type: frame
+  size: [fill, fill]
+  fill: "#FFFFFF"
+  stroke: {color: $line.default, width: 1, alignment: inside}
+  layout: {type: free}
+  children:
+    - id: cardm.bar
+      type: rect
+      position: [0, 0]
+      size: [fill, 3]
+      fill: $brand.blue
+      visible: false
+    - id: cardm.inner
+      type: frame
+      position: [0, 0]
+      size: [fill, fill]
+      layout: {type: flex, direction: column, gap: 6, padding: [16, 18]}
+      children:
+        - id: cardm.head
+          type: frame
+          size: [fill, hug]
+          layout: {type: flex, direction: row, alignItems: baseline, gap: 10}
+          children:
+            - {id: cardm.no, type: text, size: [hug, hug], fontFamily: Geist Mono, fontSize: 12, color: $text.secondary, content: "01."}
+            - {id: cardm.name, type: text, size: [hug, hug], fontFamily: {latin: Inter, ea: MiSans}, fontSize: 17, lineHeight: 24, fontWeight: 600, color: $brand.ink, content: 方案名称}
+            - {id: cardm.spacer, type: frame, size: [fill, 1], fill: "#00000000"}
+            - {id: cardm.en, type: text, size: [hug, hug], fontFamily: Geist Mono, fontSize: 9, letterSpacing: 2, color: $text.secondary, content: SOLUTION}
+        - id: cardm.desc
+          type: text
+          size: [fill, hug]
+          fontFamily: {latin: Inter, ea: MiSans}
+          fontSize: 12
+          lineHeight: 18
+          color: $text.secondary
+          maxLines: 2
+          textOverflow: ellipsis
+          content: 方案描述
+
+variants:
+  recommended:
+    true:
+      cardm.bar: {visible: true}
+      cardm.no: {color: $brand.blue}

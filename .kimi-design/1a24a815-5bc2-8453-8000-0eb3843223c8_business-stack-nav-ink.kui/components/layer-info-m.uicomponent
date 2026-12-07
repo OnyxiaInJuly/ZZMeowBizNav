@@ -1,0 +1,42 @@
+id: layer-info-m
+name: 移动端层级信息栏
+
+expose:
+  no: {node: infom.no, field: content}
+  title: {node: infom.name, field: content}
+  en: {node: infom.en, field: content}
+  desc: {node: infom.desc, field: content}
+  depth: {node: infom.depth, field: content}
+
+root:
+  id: infom.root
+  type: frame
+  size: [fill, hug]
+  layout: {type: flex, direction: column, gap: 12}
+  children:
+    - id: infom.head
+      type: frame
+      size: [fill, hug]
+      layout: {type: flex, direction: row, alignItems: baseline, gap: 14}
+      children:
+        - {id: infom.no, type: text, size: [hug, hug], fontFamily: Geist Mono, fontSize: 48, lineHeight: 56, fontWeight: 700, color: $brand.blue, content: L01}
+        - {id: infom.name, type: text, size: [hug, hug], fontFamily: {latin: Inter, ea: MiSans}, fontSize: 24, lineHeight: 32, fontWeight: 600, color: $brand.ink, content: 层级名}
+    - {id: infom.en, type: text, size: [hug, hug], fontFamily: Geist Mono, fontSize: 11, letterSpacing: 2, color: $text.secondary, content: LAYER}
+    - {id: infom.divider, type: rect, size: [fill, 1], fill: $line.default}
+    - id: infom.desc
+      type: text
+      size: [fill, hug]
+      fontFamily: {latin: Inter, ea: MiSans}
+      fontSize: 14
+      lineHeight: 22
+      color: $text.secondary
+      content: 定位说明
+    - {id: infom.depth, type: text, size: [hug, hug], fontFamily: Geist Mono, fontSize: 11, letterSpacing: 2, color: $text.secondary, content: DEPTH 01 / 05}
+
+variants:
+  theme:
+    dark:
+      infom.no: {color: $dark.link}
+      infom.name: {color: "#FFFFFF"}
+      infom.desc: {color: "#9A9AA0"}
+      infom.divider: {fill: $dark.line}

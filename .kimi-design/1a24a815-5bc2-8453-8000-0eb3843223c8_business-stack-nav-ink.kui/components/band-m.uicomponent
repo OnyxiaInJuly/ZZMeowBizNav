@@ -1,0 +1,57 @@
+id: band-m
+name: 移动端层级导航带
+
+expose:
+  no: {node: bandm.no, field: content}
+  title: {node: bandm.name, field: content}
+  en: {node: bandm.en, field: content}
+  desc: {node: bandm.desc, field: content}
+
+root:
+  id: bandm.root
+  type: frame
+  size: [fill, 100]
+  fill: "#FFFFFF14"
+  layout: {type: free}
+  children:
+    - id: bandm.bar
+      type: rect
+      position: [0, 0]
+      size: [3, fill]
+      fill: $brand.blue
+      visible: false
+    - id: bandm.inner
+      type: frame
+      position: [0, 0]
+      size: [fill, fill]
+      layout: {type: flex, direction: column, gap: 4, padding: [12, 18]}
+      children:
+        - id: bandm.head
+          type: frame
+          size: [fill, hug]
+          layout: {type: flex, direction: row, alignItems: baseline, gap: 12}
+          children:
+            - {id: bandm.no, type: text, size: [hug, hug], fontFamily: Geist Mono, fontSize: 15, fontWeight: 700, color: "#FFFFFF", content: L00}
+            - {id: bandm.name, type: text, size: [hug, hug], fontFamily: {latin: Inter, ea: MiSans}, fontSize: 19, lineHeight: 26, fontWeight: 600, color: "#FFFFFF", content: 层级名}
+            - {id: bandm.en, type: text, size: [hug, hug], fontFamily: Geist Mono, fontSize: 10, letterSpacing: 2, color: "#9A9AA0", content: LAYER}
+            - {id: bandm.spacer, type: frame, size: [fill, 1], fill: "#00000000"}
+            - {id: bandm.enter, type: text, size: [hug, hug], fontFamily: {latin: Inter, ea: MiSans}, fontSize: 13, fontWeight: 600, color: "#FFFFFF", content: 进入}
+            - {id: bandm.arrow, type: line, size: [18, 0], stroke: {color: "#FFFFFF", width: 2, cap: [butt, arrow]}}
+        - id: bandm.desc
+          type: text
+          size: [fill, hug]
+          fontFamily: {latin: Inter, ea: MiSans}
+          fontSize: 12
+          lineHeight: 17
+          color: "#9A9AA0"
+          maxLines: 2
+          textOverflow: ellipsis
+          content: 一句话说明
+
+variants:
+  current:
+    true:
+      bandm.bar: {visible: true}
+      bandm.no: {color: $brand.blue}
+      bandm.enter: {color: $brand.blue}
+      bandm.arrow: {stroke: {color: $brand.blue, width: 2, cap: [butt, arrow]}}

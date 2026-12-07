@@ -1,0 +1,1292 @@
+name: 分层业务导航 · 墨韵版（移动端）
+
+children:
+  - {
+      id: m.note.overview,
+      type: text,
+      position: [ 0, -48 ],
+      size: [ hug, hug ],
+      fontFamily: { latin: Inter, ea: MiSans },
+      fontSize: 32,
+      fontWeight: 700,
+      color: "#000000",
+      content: 移动端 · 总览
+    }
+  - {
+      id: m.note.l1,
+      type: text,
+      position: [ 470, -48 ],
+      size: [ hug, hug ],
+      fontFamily: { latin: Inter, ea: MiSans },
+      fontSize: 32,
+      fontWeight: 700,
+      color: "#000000",
+      content: 移动端 · L01
+    }
+  - {
+      id: m.note.l2,
+      type: text,
+      position: [ 940, -48 ],
+      size: [ hug, hug ],
+      fontFamily: { latin: Inter, ea: MiSans },
+      fontSize: 32,
+      fontWeight: 700,
+      color: "#000000",
+      content: 移动端 · L02
+    }
+  - {
+      id: m.note.l3,
+      type: text,
+      position: [ 1410, -48 ],
+      size: [ hug, hug ],
+      fontFamily: { latin: Inter, ea: MiSans },
+      fontSize: 32,
+      fontWeight: 700,
+      color: "#000000",
+      content: 移动端 · L03
+    }
+  - {
+      id: m.note.l4,
+      type: text,
+      position: [ 0, 924 ],
+      size: [ hug, hug ],
+      fontFamily: { latin: Inter, ea: MiSans },
+      fontSize: 32,
+      fontWeight: 700,
+      color: "#000000",
+      content: 移动端 · L04
+    }
+  - {
+      id: m.note.l5,
+      type: text,
+      position: [ 470, 924 ],
+      size: [ hug, hug ],
+      fontFamily: { latin: Inter, ea: MiSans },
+      fontSize: 32,
+      fontWeight: 700,
+      color: "#000000",
+      content: 移动端 · L05
+    }
+  - {
+      id: m.note.finance,
+      type: text,
+      position: [ 940, 924 ],
+      size: [ hug, hug ],
+      fontFamily: { latin: Inter, ea: MiSans },
+      fontSize: 32,
+      fontWeight: 700,
+      color: "#000000",
+      content: 移动端 · 金融
+    }
+  - {
+      id: m.note.agents,
+      type: text,
+      position: [ 1410, 924 ],
+      size: [ hug, hug ],
+      fontFamily: { latin: Inter, ea: MiSans },
+      fontSize: 32,
+      fontWeight: 700,
+      color: "#000000",
+      content: 移动端 · Agents
+    }
+
+  - id: screen.m.overview
+    type: frame
+    position: [ 0, 0 ]
+    size: [ 390, 844 ]
+    fill: $brand.ink
+    layout: { type: free }
+    children:
+      - id: m.ov.bg
+        type: rect
+        position: [ 0, 0 ]
+        size: [ 390, 844 ]
+        fill:
+          {
+            type: image,
+            src: assets/hero-ink.png,
+            fit: cover,
+            crop: [ 0, 0, 0.06, 0 ]
+          }
+      - id: m.ov.scrim
+        type: rect
+        position: [ 0, 200 ]
+        size: [ 390, 644 ]
+        fill:
+          type: linearGradient
+          angle: 180
+          stops:
+            - [ 0, "#0A0A0A00" ]
+            - [ 0.35, "#0A0A0A8C" ]
+            - [ 1, "#0A0A0AD9" ]
+      - {
+          id: m.ov.brand.mark,
+          type: rect,
+          position: [ 24, 32 ],
+          size: [ 12, 12 ],
+          fill: "#FFFFFF"
+        }
+      - {
+          id: m.ov.brand.text,
+          type: text,
+          position: [ 42, 30 ],
+          size: [ hug, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 12,
+          fontWeight: 700,
+          letterSpacing: 2,
+          color: "#FFFFFF",
+          content: ZaZaMeow
+        }
+      - {
+          id: m.ov.meta,
+          type: text,
+          position: [ 214, 32 ],
+          size: [ 152, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 10,
+          letterSpacing: 1,
+          color: $dark.link,
+          align: [ right, top ],
+          content: SOLUTION STACK / 2025
+        }
+      - {
+          id: m.ov.quote,
+          type: text,
+          position: [ 24, 84 ],
+          size: [ 342, hug ],
+          fontFamily: 思源宋体,
+          fontSize: 15,
+          lineHeight: 24,
+          color: "#FFFFFF99",
+          content: 从业务到算力，一层一世界
+        }
+      - {
+          id: m.ov.title,
+          type: text,
+          position: [ 24, 118 ],
+          size: [ hug, hug ],
+          fontFamily: { latin: Inter, ea: MiSans },
+          fontSize: 36,
+          lineHeight: 44,
+          fontWeight: 700,
+          color: "#FFFFFF",
+          content: 分层业务导航
+        }
+      - {
+          id: m.ov.en,
+          type: text,
+          position: [ 24, 170 ],
+          size: [ hug, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 10,
+          letterSpacing: 2,
+          color: $dark.link,
+          content: LAYERED BUSINESS NAVIGATION
+        }
+      - {
+          id: m.ov.accent,
+          type: rect,
+          position: [ 24, 196 ],
+          size: [ 40, 3 ],
+          fill: $brand.blue
+        }
+      - {
+          id: m.ov.depth,
+          type: text,
+          position: [ 24, 220 ],
+          size: [ hug, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 10,
+          letterSpacing: 1,
+          color: "#9A9AA0",
+          content: DEPTH 00 / 05
+        }
+      - {
+          id: m.ov.page,
+          type: text,
+          position: [ 242, 220 ],
+          size: [ 124, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 10,
+          letterSpacing: 1,
+          color: "#9A9AA0",
+          align: [ right, top ],
+          content: P.01 / 08
+        }
+      - id: m.ov.bands
+        type: frame
+        position: [ 24, 248 ]
+        size: [ 342, hug ]
+        layout: { type: flex, direction: column, gap: 4 }
+        children:
+          - id: m.band.l1
+            type: instance
+            source: band-m
+            size: [ fill, 104 ]
+            values:
+              no: L01
+              title: 行业解决方案
+              en: INDUSTRIES
+              desc: 面向金融、政务、医疗、制造、教育、能源等行业的业务解决方案
+              current: true
+          - id: m.band.l2
+            type: instance
+            source: band-m
+            size: [ fill, 104 ]
+            values:
+              no: L02
+              title: 智能体解决方案
+              en: APPLICATIONS
+              desc: Agents、MaaS、APIs 三类应用形态，连接模型能力与业务场景
+          - id: m.band.l3
+            type: instance
+            source: band-m
+            size: [ fill, 104 ]
+            values:
+              no: L03
+              title: 算力服务
+              en: APP INFRA
+              desc: 云服务、PaaS 平台与 Agents Infra，承载应用的构建与运行
+          - id: m.band.l4
+            type: instance
+            source: band-m
+            size: [ fill, 104 ]
+            values:
+              no: L04
+              title: 硬件设备
+              en: HARDWARE
+              desc: AI 服务器、推理一体机与边缘设备，提供底层算力载体
+          - id: m.band.l5
+            type: instance
+            source: band-m
+            size: [ fill, 104 ]
+            values:
+              no: L05
+              title: 基础设施
+              en: INFRASTRUCTURE
+              desc: 数据中心、骨干网络与电力制冷，支撑全栈稳定运行
+
+  - id: screen.m.l1
+    type: frame
+    position: [ 470, 0 ]
+    size: [ 390, 844 ]
+    fill: "#FFFFFF"
+    layout: { type: free }
+    children:
+      - id: m.l1.img
+        type: rect
+        position: [ 0, 64 ]
+        size: [ 390, 140 ]
+        fill:
+          {
+            type: image,
+            src: assets/ink-side-light.png,
+            fit: cover,
+            position: [ 0.5, 0.5 ]
+          }
+      - id: m.l1.bc
+        type: frame
+        position: [ 24, 28 ]
+        size: [ hug, hug ]
+        layout: { type: flex, direction: row, gap: 8, alignItems: center }
+        children:
+          - {
+              id: m.bc.home.l1,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: { latin: Inter, ea: MiSans },
+              fontSize: 13,
+              color: $text.secondary,
+              content: L00 总览
+            }
+          - {
+              id: m.l1.bc.sep,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: Geist Mono,
+              fontSize: 12,
+              color: $text.secondary,
+              content: /
+            }
+          - {
+              id: m.l1.bc.cur,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: { latin: Inter, ea: MiSans },
+              fontSize: 13,
+              color: $brand.blue,
+              content: L01 行业解决方案
+            }
+      - {
+          id: m.l1.brand.mark,
+          type: rect,
+          position: [ 250, 32 ],
+          size: [ 12, 12 ],
+          fill: $brand.ink
+        }
+      - {
+          id: m.l1.brand.text,
+          type: text,
+          position: [ 268, 30 ],
+          size: [ hug, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 12,
+          fontWeight: 700,
+          letterSpacing: 2,
+          color: $brand.ink,
+          content: ZaZaMeow
+        }
+      - id: m.l1.info
+        type: instance
+        source: layer-info-m
+        position: [ 24, 224 ]
+        size: [ 342, hug ]
+        values:
+          no: L01
+          title: 行业解决方案
+          en: INDUSTRIES
+          desc: 从行业场景出发，将 AI 能力封装为可直接落地的业务解决方案，覆盖金融、政务、医疗、制造、教育与能源六大行业。
+          depth: DEPTH 01 / 05
+      - {
+          id: m.l1.list.header,
+          type: text,
+          position: [ 24, 424 ],
+          size: [ 342, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 11,
+          letterSpacing: 2,
+          color: $text.secondary,
+          align: [ right, top ],
+          content: SUB-ITEMS / 06
+        }
+      - id: m.l1.rows
+        type: frame
+        position: [ 24, 452 ]
+        size: [ 342, hug ]
+        layout: { type: flex, direction: column, gap: 6 }
+        children:
+          - id: m.row.finance
+            type: instance
+            source: nav-row-m
+            size: [ fill, 44 ]
+            values: { no: "01.", title: 金融, desc: 智能风控、智能投顾与合规审核的一体化方案 }
+          - id: m.row.l1.gov
+            type: instance
+            source: nav-row-m
+            size: [ fill, 44 ]
+            values: { no: "02.", title: 政务, desc: 一网通办、城市治理与政务知识问答 }
+          - id: m.row.l1.med
+            type: instance
+            source: nav-row-m
+            size: [ fill, 44 ]
+            values: { no: "03.", title: 医疗, desc: 辅助诊断、病历质控与患者随访服务 }
+          - id: m.row.l1.mfg
+            type: instance
+            source: nav-row-m
+            size: [ fill, 44 ]
+            values: { no: "04.", title: 制造, desc: 工业视觉质检与设备预测性维护 }
+          - id: m.row.l1.edu
+            type: instance
+            source: nav-row-m
+            size: [ fill, 44 ]
+            values: { no: "05.", title: 教育, desc: 个性化学习助手与教研资源生成 }
+          - id: m.row.l1.energy
+            type: instance
+            source: nav-row-m
+            size: [ fill, 44 ]
+            values: { no: "06.", title: 能源, desc: 电网调度优化与巡检作业智能化 }
+      - {
+          id: m.l1.page,
+          type: text,
+          position: [ 24, 806 ],
+          size: [ hug, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 11,
+          letterSpacing: 2,
+          color: $text.secondary,
+          content: P.02 / 08
+        }
+
+  - id: screen.m.l2
+    type: frame
+    position: [ 940, 0 ]
+    size: [ 390, 844 ]
+    fill: "#FFFFFF"
+    layout: { type: free }
+    children:
+      - id: m.l2.img
+        type: rect
+        position: [ 0, 64 ]
+        size: [ 390, 140 ]
+        fill:
+          {
+            type: image,
+            src: assets/ink-side-light.png,
+            fit: cover,
+            position: [ 0.5, 0.12 ]
+          }
+      - id: m.l2.bc
+        type: frame
+        position: [ 24, 28 ]
+        size: [ hug, hug ]
+        layout: { type: flex, direction: row, gap: 8, alignItems: center }
+        children:
+          - {
+              id: m.bc.home.l2,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: { latin: Inter, ea: MiSans },
+              fontSize: 13,
+              color: $text.secondary,
+              content: L00 总览
+            }
+          - {
+              id: m.l2.bc.sep,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: Geist Mono,
+              fontSize: 12,
+              color: $text.secondary,
+              content: /
+            }
+          - {
+              id: m.l2.bc.cur,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: { latin: Inter, ea: MiSans },
+              fontSize: 13,
+              color: $brand.blue,
+              content: L02 智能体解决方案
+            }
+      - {
+          id: m.l2.brand.mark,
+          type: rect,
+          position: [ 250, 32 ],
+          size: [ 12, 12 ],
+          fill: $brand.ink
+        }
+      - {
+          id: m.l2.brand.text,
+          type: text,
+          position: [ 268, 30 ],
+          size: [ hug, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 12,
+          fontWeight: 700,
+          letterSpacing: 2,
+          color: $brand.ink,
+          content: ZaZaMeow
+        }
+      - id: m.l2.info
+        type: instance
+        source: layer-info-m
+        position: [ 24, 224 ]
+        size: [ 342, hug ]
+        values:
+          no: L02
+          title: 智能体解决方案
+          en: APPLICATIONS
+          desc: 以 Agents、MaaS 与 APIs 三种形态交付模型能力，让业务团队以合适的集成深度调用智能。
+          depth: DEPTH 02 / 05
+      - {
+          id: m.l2.list.header,
+          type: text,
+          position: [ 24, 424 ],
+          size: [ 342, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 11,
+          letterSpacing: 2,
+          color: $text.secondary,
+          align: [ right, top ],
+          content: SUB-ITEMS / 03
+        }
+      - id: m.l2.rows
+        type: frame
+        position: [ 24, 452 ]
+        size: [ 342, hug ]
+        layout: { type: flex, direction: column, gap: 10 }
+        children:
+          - id: m.row.agents
+            type: instance
+            source: nav-row-m
+            size: [ fill, 72 ]
+            values: { no: "01.", title: Agents 智能体应用, desc: 面向具体岗位的自主任务执行体，覆盖客服、办公、研发与营销场景 }
+          - id: m.row.l2.maas
+            type: instance
+            source: nav-row-m
+            size: [ fill, 72 ]
+            values: { no: "02.", title: MaaS 模型即服务, desc: 模型托管、精调与推理加速的一站式平台，按效果持续迭代 }
+          - id: m.row.l2.apis
+            type: instance
+            source: nav-row-m
+            size: [ fill, 72 ]
+            values: { no: "03.", title: APIs 开放接口, desc: 标准化模型与工具接口，按量计费，分钟级接入现有系统 }
+      - {
+          id: m.l2.page,
+          type: text,
+          position: [ 24, 806 ],
+          size: [ hug, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 11,
+          letterSpacing: 2,
+          color: $text.secondary,
+          content: P.03 / 08
+        }
+
+  - id: screen.m.l3
+    type: frame
+    position: [ 1410, 0 ]
+    size: [ 390, 844 ]
+    fill: "#FFFFFF"
+    layout: { type: free }
+    children:
+      - id: m.l3.img
+        type: rect
+        position: [ 0, 64 ]
+        size: [ 390, 140 ]
+        fill:
+          {
+            type: image,
+            src: assets/ink-side-light.png,
+            fit: cover,
+            position: [ 0.5, 0.88 ]
+          }
+      - id: m.l3.bc
+        type: frame
+        position: [ 24, 28 ]
+        size: [ hug, hug ]
+        layout: { type: flex, direction: row, gap: 8, alignItems: center }
+        children:
+          - {
+              id: m.bc.home.l3,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: { latin: Inter, ea: MiSans },
+              fontSize: 13,
+              color: $text.secondary,
+              content: L00 总览
+            }
+          - {
+              id: m.l3.bc.sep,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: Geist Mono,
+              fontSize: 12,
+              color: $text.secondary,
+              content: /
+            }
+          - {
+              id: m.l3.bc.cur,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: { latin: Inter, ea: MiSans },
+              fontSize: 13,
+              color: $brand.blue,
+              content: L03 算力服务
+            }
+      - {
+          id: m.l3.brand.mark,
+          type: rect,
+          position: [ 250, 32 ],
+          size: [ 12, 12 ],
+          fill: $brand.ink
+        }
+      - {
+          id: m.l3.brand.text,
+          type: text,
+          position: [ 268, 30 ],
+          size: [ hug, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 12,
+          fontWeight: 700,
+          letterSpacing: 2,
+          color: $brand.ink,
+          content: ZaZaMeow
+        }
+      - id: m.l3.info
+        type: instance
+        source: layer-info-m
+        position: [ 24, 224 ]
+        size: [ 342, hug ]
+        values:
+          no: L03
+          title: 算力服务
+          en: APP INFRA
+          desc: 云服务、PaaS 与 Agents Infra 共同构成应用的运行底座，负责弹性伸缩、编排调度与运行时保障。
+          depth: DEPTH 03 / 05
+      - {
+          id: m.l3.list.header,
+          type: text,
+          position: [ 24, 424 ],
+          size: [ 342, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 11,
+          letterSpacing: 2,
+          color: $text.secondary,
+          align: [ right, top ],
+          content: SUB-ITEMS / 03
+        }
+      - id: m.l3.rows
+        type: frame
+        position: [ 24, 452 ]
+        size: [ 342, hug ]
+        layout: { type: flex, direction: column, gap: 10 }
+        children:
+          - id: m.row.l3.cloud
+            type: instance
+            source: nav-row-m
+            size: [ fill, 72 ]
+            values: { no: "01.", title: 云服务, desc: 弹性算力、对象存储与全球加速网络，支撑业务高峰 }
+          - id: m.row.l3.paas
+            type: instance
+            source: nav-row-m
+            size: [ fill, 72 ]
+            values: { no: "02.", title: PaaS 平台, desc: 容器编排、DevOps 流水线与中间件全家桶 }
+          - id: m.row.l3.infra
+            type: instance
+            source: nav-row-m
+            size: [ fill, 72 ]
+            values: { no: "03.", title: Agents Infra, desc: 记忆、工具调用、沙箱执行与多智能体编排运行时 }
+      - {
+          id: m.l3.page,
+          type: text,
+          position: [ 24, 806 ],
+          size: [ hug, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 11,
+          letterSpacing: 2,
+          color: $text.secondary,
+          content: P.04 / 08
+        }
+
+  - id: screen.m.l4
+    type: frame
+    position: [ 0, 1004 ]
+    size: [ 390, 844 ]
+    fill: "#FFFFFF"
+    layout: { type: free }
+    children:
+      - id: m.l4.img
+        type: rect
+        position: [ 0, 64 ]
+        size: [ 390, 140 ]
+        fill:
+          {
+            type: image,
+            src: assets/ink-side-light.png,
+            fit: cover,
+            position: [ 0.62, 0.35 ]
+          }
+      - id: m.l4.bc
+        type: frame
+        position: [ 24, 28 ]
+        size: [ hug, hug ]
+        layout: { type: flex, direction: row, gap: 8, alignItems: center }
+        children:
+          - {
+              id: m.bc.home.l4,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: { latin: Inter, ea: MiSans },
+              fontSize: 13,
+              color: $text.secondary,
+              content: L00 总览
+            }
+          - {
+              id: m.l4.bc.sep,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: Geist Mono,
+              fontSize: 12,
+              color: $text.secondary,
+              content: /
+            }
+          - {
+              id: m.l4.bc.cur,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: { latin: Inter, ea: MiSans },
+              fontSize: 13,
+              color: $brand.blue,
+              content: L04 硬件设备
+            }
+      - {
+          id: m.l4.brand.mark,
+          type: rect,
+          position: [ 250, 32 ],
+          size: [ 12, 12 ],
+          fill: $brand.ink
+        }
+      - {
+          id: m.l4.brand.text,
+          type: text,
+          position: [ 268, 30 ],
+          size: [ hug, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 12,
+          fontWeight: 700,
+          letterSpacing: 2,
+          color: $brand.ink,
+          content: ZaZaMeow
+        }
+      - id: m.l4.info
+        type: instance
+        source: layer-info-m
+        position: [ 24, 224 ]
+        size: [ 342, hug ]
+        values:
+          no: L04
+          title: 硬件设备
+          en: HARDWARE
+          desc: 自研与合作硬件承载推理与训练负载，从数据中心服务器到边缘侧一体机按需部署。
+          depth: DEPTH 04 / 05
+      - {
+          id: m.l4.list.header,
+          type: text,
+          position: [ 24, 424 ],
+          size: [ 342, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 11,
+          letterSpacing: 2,
+          color: $text.secondary,
+          align: [ right, top ],
+          content: SUB-ITEMS / 04
+        }
+      - id: m.l4.rows
+        type: frame
+        position: [ 24, 452 ]
+        size: [ 342, hug ]
+        layout: { type: flex, direction: column, gap: 8 }
+        children:
+          - id: m.row.l4.server
+            type: instance
+            source: nav-row-m
+            size: [ fill, 56 ]
+            values: { no: "01.", title: AI 服务器, desc: 高密度 GPU 训练与推理服务器 }
+          - id: m.row.l4.appliance
+            type: instance
+            source: nav-row-m
+            size: [ fill, 56 ]
+            values: { no: "02.", title: 推理一体机, desc: 开箱即用的私有化部署整机 }
+          - id: m.row.l4.edge
+            type: instance
+            source: nav-row-m
+            size: [ fill, 56 ]
+            values: { no: "03.", title: 边缘计算设备, desc: 面向产线与门店的低时延边缘节点 }
+          - id: m.row.l4.network
+            type: instance
+            source: nav-row-m
+            size: [ fill, 56 ]
+            values: { no: "04.", title: 网络互联设备, desc: 高速交换与无损网络组网方案 }
+      - {
+          id: m.l4.page,
+          type: text,
+          position: [ 24, 806 ],
+          size: [ hug, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 11,
+          letterSpacing: 2,
+          color: $text.secondary,
+          content: P.05 / 08
+        }
+
+  - id: screen.m.l5
+    type: frame
+    position: [ 470, 1004 ]
+    size: [ 390, 844 ]
+    fill: $brand.ink
+    layout: { type: free }
+    children:
+      - id: m.l5.img
+        type: rect
+        position: [ 0, 64 ]
+        size: [ 390, 140 ]
+        fill:
+          {
+            type: image,
+            src: assets/tech-dark.png,
+            fit: cover,
+            crop: [ 0, 0, 0.07, 0 ]
+          }
+      - id: m.l5.fade
+        type: rect
+        position: [ 0, 64 ]
+        size: [ 390, 140 ]
+        fill:
+          type: linearGradient
+          angle: 90
+          stops:
+            - [ 0, "#0A0A0A" ]
+            - [ 0.45, "#0A0A0A00" ]
+            - [ 1, "#0A0A0A00" ]
+      - id: m.l5.bc
+        type: frame
+        position: [ 24, 28 ]
+        size: [ hug, hug ]
+        layout: { type: flex, direction: row, gap: 8, alignItems: center }
+        children:
+          - {
+              id: m.bc.home.l5,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: { latin: Inter, ea: MiSans },
+              fontSize: 13,
+              color: "#9A9AA0",
+              content: L00 总览
+            }
+          - {
+              id: m.l5.bc.sep,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: Geist Mono,
+              fontSize: 12,
+              color: "#9A9AA0",
+              content: /
+            }
+          - {
+              id: m.l5.bc.cur,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: { latin: Inter, ea: MiSans },
+              fontSize: 13,
+              color: $dark.link,
+              content: L05 基础设施
+            }
+      - {
+          id: m.l5.brand.mark,
+          type: rect,
+          position: [ 250, 32 ],
+          size: [ 12, 12 ],
+          fill: "#FFFFFF"
+        }
+      - {
+          id: m.l5.brand.text,
+          type: text,
+          position: [ 268, 30 ],
+          size: [ hug, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 12,
+          fontWeight: 700,
+          letterSpacing: 2,
+          color: "#FFFFFF",
+          content: ZaZaMeow
+        }
+      - id: m.l5.info
+        type: instance
+        source: layer-info-m
+        position: [ 24, 224 ]
+        size: [ 342, hug ]
+        values:
+          no: L05
+          title: 基础设施
+          en: INFRASTRUCTURE
+          desc: 数据中心、骨干网络与电力制冷构成全栈基石，保障算力供给的稳定性、安全性与可持续性。
+          depth: DEPTH 05 / 05
+          theme: dark
+      - {
+          id: m.l5.list.header,
+          type: text,
+          position: [ 24, 424 ],
+          size: [ 342, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 11,
+          letterSpacing: 2,
+          color: "#9A9AA0",
+          align: [ right, top ],
+          content: SUB-ITEMS / 04
+        }
+      - id: m.l5.rows
+        type: frame
+        position: [ 24, 452 ]
+        size: [ 342, hug ]
+        layout: { type: flex, direction: column, gap: 8 }
+        children:
+          - id: m.row.l5.dc
+            type: instance
+            source: nav-row-m
+            size: [ fill, 56 ]
+            values: { no: "01.", title: 数据中心, desc: 自建与合建 Tier III+ 高标准机房, theme: dark }
+          - id: m.row.l5.net
+            type: instance
+            source: nav-row-m
+            size: [ fill, 56 ]
+            values: { no: "02.", title: 骨干网络, desc: 低时延多云互联与专线接入, theme: dark }
+          - id: m.row.l5.power
+            type: instance
+            source: nav-row-m
+            size: [ fill, 56 ]
+            values: { no: "03.", title: 电力与制冷, desc: 绿电直供与液冷散热系统, theme: dark }
+          - id: m.row.l5.sec
+            type: instance
+            source: nav-row-m
+            size: [ fill, 56 ]
+            values: { no: "04.", title: 安全合规, desc: 等保四级认证与数据主权保障, theme: dark }
+      - {
+          id: m.l5.page,
+          type: text,
+          position: [ 24, 806 ],
+          size: [ hug, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 11,
+          letterSpacing: 2,
+          color: "#9A9AA0",
+          content: P.06 / 08
+        }
+
+  - id: screen.m.finance
+    type: frame
+    position: [ 940, 1004 ]
+    size: [ 390, 844 ]
+    fill: "#FFFFFF"
+    layout: { type: free }
+    children:
+      - id: m.fin.img
+        type: rect
+        position: [ 0, 64 ]
+        size: [ 390, 140 ]
+        fill:
+          {
+            type: image,
+            src: assets/ink-side-light.png,
+            fit: cover,
+            position: [ 0.38, 0.62 ]
+          }
+      - id: m.fin.bc
+        type: frame
+        position: [ 24, 28 ]
+        size: [ hug, hug ]
+        layout: { type: flex, direction: row, gap: 8, alignItems: center }
+        children:
+          - {
+              id: m.bc.home.finance,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: { latin: Inter, ea: MiSans },
+              fontSize: 13,
+              color: $text.secondary,
+              content: L00 总览
+            }
+          - {
+              id: m.fin.bc.sep1,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: Geist Mono,
+              fontSize: 12,
+              color: $text.secondary,
+              content: /
+            }
+          - {
+              id: m.bc.parent.finance,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: { latin: Inter, ea: MiSans },
+              fontSize: 13,
+              color: $text.secondary,
+              content: L01 行业解决方案
+            }
+          - {
+              id: m.fin.bc.sep2,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: Geist Mono,
+              fontSize: 12,
+              color: $text.secondary,
+              content: /
+            }
+          - {
+              id: m.fin.bc.cur,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: { latin: Inter, ea: MiSans },
+              fontSize: 13,
+              color: $brand.blue,
+              content: 金融
+            }
+      - {
+          id: m.fin.brand.mark,
+          type: rect,
+          position: [ 250, 32 ],
+          size: [ 12, 12 ],
+          fill: $brand.ink
+        }
+      - {
+          id: m.fin.brand.text,
+          type: text,
+          position: [ 268, 30 ],
+          size: [ hug, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 12,
+          fontWeight: 700,
+          letterSpacing: 2,
+          color: $brand.ink,
+          content: ZaZaMeow
+        }
+      - id: m.fin.info
+        type: instance
+        source: layer-info-m
+        position: [ 24, 224 ]
+        size: [ 342, hug ]
+        values:
+          no: "01."
+          title: 金融
+          en: FINANCE
+          desc: 面向银行、证券与保险机构的智能化解决方案，覆盖风控、投顾、客服与合规四大核心场景。
+          depth: DEPTH 02 / 05
+      - {
+          id: m.fin.list.header,
+          type: text,
+          position: [ 24, 424 ],
+          size: [ 342, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 11,
+          letterSpacing: 2,
+          color: $text.secondary,
+          align: [ right, top ],
+          content: SOLUTIONS / 04
+        }
+      - id: m.fin.rows
+        type: frame
+        position: [ 24, 452 ]
+        size: [ 342, hug ]
+        layout: { type: flex, direction: column, gap: 8 }
+        children:
+          - id: m.row.fin.risk
+            type: instance
+            source: nav-row-m
+            size: [ fill, 56 ]
+            values: { no: "01.", title: 智能风控, desc: 实时交易反欺诈、信用评估与风险预警 }
+          - id: m.row.fin.invest
+            type: instance
+            source: nav-row-m
+            size: [ fill, 56 ]
+            values: { no: "02.", title: 智能投顾, desc: 用户画像驱动的资产配置与投研辅助 }
+          - id: m.row.fin.service
+            type: instance
+            source: nav-row-m
+            size: [ fill, 56 ]
+            values: { no: "03.", title: 智能客服, desc: 7×24 全渠道业务咨询与办理 }
+          - id: m.row.fin.comply
+            type: instance
+            source: nav-row-m
+            size: [ fill, 56 ]
+            values: { no: "04.", title: 合规审核, desc: 合同与信息披露文件的自动审查 }
+      - {
+          id: m.fin.page,
+          type: text,
+          position: [ 24, 806 ],
+          size: [ hug, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 11,
+          letterSpacing: 2,
+          color: $text.secondary,
+          content: P.07 / 08
+        }
+
+  - id: screen.m.agents
+    type: frame
+    position: [ 1410, 1004 ]
+    size: [ 390, 844 ]
+    fill: "#FFFFFF"
+    layout: { type: free }
+    children:
+      - id: m.agt.banner
+        type: rect
+        position: [ 0, 0 ]
+        size: [ 390, 180 ]
+        fill: { type: image, src: assets/ink-banner.png, fit: cover }
+      - id: m.agt.bc
+        type: frame
+        position: [ 24, 28 ]
+        size: [ hug, hug ]
+        layout: { type: flex, direction: row, gap: 8, alignItems: center }
+        children:
+          - {
+              id: m.bc.home.agents,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: { latin: Inter, ea: MiSans },
+              fontSize: 13,
+              color: $text.secondary,
+              content: L00 总览
+            }
+          - {
+              id: m.agt.bc.sep1,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: Geist Mono,
+              fontSize: 12,
+              color: $text.secondary,
+              content: /
+            }
+          - {
+              id: m.bc.parent.agents,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: { latin: Inter, ea: MiSans },
+              fontSize: 13,
+              color: $text.secondary,
+              content: L02 智能体解决方案
+            }
+          - {
+              id: m.agt.bc.sep2,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: Geist Mono,
+              fontSize: 12,
+              color: $text.secondary,
+              content: /
+            }
+          - {
+              id: m.agt.bc.cur,
+              type: text,
+              size: [ hug, hug ],
+              fontFamily: { latin: Inter, ea: MiSans },
+              fontSize: 13,
+              color: $brand.blue,
+              content: Agents
+            }
+      - {
+          id: m.agt.title,
+          type: text,
+          position: [ 24, 96 ],
+          size: [ hug, hug ],
+          fontFamily: { latin: Inter, ea: MiSans },
+          fontSize: 24,
+          lineHeight: 32,
+          fontWeight: 600,
+          color: $brand.ink,
+          content: Agents 智能体应用
+        }
+      - {
+          id: m.agt.en,
+          type: text,
+          position: [ 24, 136 ],
+          size: [ hug, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 10,
+          letterSpacing: 2,
+          color: $text.secondary,
+          content: AGENTS / AUTONOMOUS TASK EXECUTION
+        }
+      - id: m.agt.desc
+        type: text
+        position: [ 24, 214 ]
+        size: [ 342, hug ]
+        fontFamily: { latin: Inter, ea: MiSans }
+        fontSize: 13
+        lineHeight: 20
+        color: $text.secondary
+        content: 面向具体业务岗位的自主智能体，可按岗位开箱配置，也可在平台上自定义编排。
+      - {
+          id: m.agt.list.header,
+          type: text,
+          position: [ 24, 258 ],
+          size: [ 342, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 11,
+          letterSpacing: 2,
+          color: $text.secondary,
+          align: [ right, top ],
+          content: SUB-ITEMS / 04
+        }
+      - id: m.agt.cards
+        type: frame
+        position: [ 24, 286 ]
+        size: [ 342, hug ]
+        layout: { type: flex, direction: column, gap: 10 }
+        children:
+          - id: m.card.service
+            type: instance
+            source: card-m
+            size: [ fill, 104 ]
+            values:
+              no: "01."
+              title: 客服 Agent
+              en: SERVICE AGENT
+              desc: 全渠道咨询接待、工单流转与服务质检
+              recommended: true
+          - id: m.card.work
+            type: instance
+            source: card-m
+            size: [ fill, 104 ]
+            values: { no: "02.", title: 办公 Agent, en: WORK AGENT, desc: 文档处理、会议纪要与企业知识库问答 }
+          - id: m.card.dev
+            type: instance
+            source: card-m
+            size: [ fill, 104 ]
+            values: { no: "03.", title: 研发 Agent, en: DEV AGENT, desc: 代码生成、评审与自动化测试的全流程协同 }
+          - id: m.card.marketing
+            type: instance
+            source: card-m
+            size: [ fill, 104 ]
+            values: { no: "04.", title: 营销 Agent, en: MARKETING AGENT, desc: 内容生成、投放优化与线索培育 }
+      - {
+          id: m.agt.page,
+          type: text,
+          position: [ 24, 806 ],
+          size: [ hug, hug ],
+          fontFamily: Geist Mono,
+          fontSize: 11,
+          letterSpacing: 2,
+          color: $text.secondary,
+          content: P.08 / 08
+        }
+
+prototype: |
+  flow mobile_overview = "screen.m.overview" {
+    viewport: [390, 844]
+    display: ["fit", "fit"]
+  }
+
+  on click("m.band.l1") {
+    navigate("screen.m.l1", transition: push("right", 280))
+  }
+  on click("m.band.l2") {
+    navigate("screen.m.l2", transition: push("right", 280))
+  }
+  on click("m.band.l3") {
+    navigate("screen.m.l3", transition: push("right", 280))
+  }
+  on click("m.band.l4") {
+    navigate("screen.m.l4", transition: push("right", 280))
+  }
+  on click("m.band.l5") {
+    navigate("screen.m.l5", transition: push("right", 280))
+  }
+
+  on click("m.bc.home.l1") {
+    back(transition: push("left", 280))
+  }
+  on click("m.bc.home.l2") {
+    back(transition: push("left", 280))
+  }
+  on click("m.bc.home.l3") {
+    back(transition: push("left", 280))
+  }
+  on click("m.bc.home.l4") {
+    back(transition: push("left", 280))
+  }
+  on click("m.bc.home.l5") {
+    back(transition: push("left", 280))
+  }
+
+  on click("m.row.finance") {
+    navigate("screen.m.finance", transition: push("right", 280))
+  }
+  on click("m.row.agents") {
+    navigate("screen.m.agents", transition: push("right", 280))
+  }
+
+  on click("m.bc.parent.finance") {
+    back(transition: push("left", 280))
+  }
+  on click("m.bc.home.finance") {
+    navigate("screen.m.overview", transition: push("left", 280))
+  }
+  on click("m.bc.parent.agents") {
+    back(transition: push("left", 280))
+  }
+  on click("m.bc.home.agents") {
+    navigate("screen.m.overview", transition: push("left", 280))
+  }

@@ -1,0 +1,37 @@
+id: nav-row-m
+name: 移动端导航行
+
+expose:
+  no: {node: rowm.no, field: content}
+  title: {node: rowm.title, field: content}
+  desc: {node: rowm.desc, field: content}
+
+root:
+  id: rowm.root
+  type: frame
+  size: [fill, 48]
+  stroke: {color: $line.default, width: [0, 0, 1, 0], alignment: inside}
+  layout: {type: flex, direction: row, alignItems: center, gap: 12, padding: [0, 4]}
+  children:
+    - {id: rowm.no, type: text, size: [28, hug], fontFamily: Geist Mono, fontSize: 12, color: $text.secondary, content: "01."}
+    - {id: rowm.title, type: text, size: [96, hug], fontFamily: {latin: Inter, ea: MiSans}, fontSize: 15, lineHeight: 22, fontWeight: 600, color: $brand.ink, content: 子项名称}
+    - id: rowm.desc
+      type: text
+      size: [fill, hug]
+      fontFamily: {latin: Inter, ea: MiSans}
+      fontSize: 12
+      lineHeight: 17
+      color: $text.secondary
+      maxLines: 2
+      textOverflow: ellipsis
+      content: 一行描述
+    - {id: rowm.arrow, type: line, size: [16, 0], stroke: {color: $brand.ink, width: 1.5, cap: [butt, arrow]}}
+
+variants:
+  theme:
+    dark:
+      rowm.root: {stroke: {color: $dark.line, width: [0, 0, 1, 0], alignment: inside}}
+      rowm.title: {color: "#FFFFFF"}
+      rowm.desc: {color: "#9A9AA0"}
+      rowm.no: {color: "#9A9AA0"}
+      rowm.arrow: {stroke: {color: $dark.link, width: 1.5, cap: [butt, arrow]}}

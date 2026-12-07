@@ -47,3 +47,4 @@ customFonts:
 
 pages:
   - pages/stack.uipage
+  - pages/mobile.uipage
