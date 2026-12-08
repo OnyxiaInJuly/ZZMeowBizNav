@@ -43,6 +43,14 @@ export default function Overview({ onNavigate }) {
           desc="Agents、MaaS、APIs 三类应用形态，连接模型能力与业务场景"
           theme="dark"
           onClick={() => onNavigate('l2')}
+          ql1="DSH"
+          ql2="WorkBuddy"
+          ql3="豆包工作"
+          hot3
+          ql4="千问办公"
+          ql5="KIMI"
+          ql6="Evomap"
+          links="six"
         />
         <Band
           no="L03"
@@ -51,6 +59,12 @@ export default function Overview({ onNavigate }) {
           desc="云服务、PaaS 平台与 Agents Infra，承载应用的构建与运行"
           theme="dark"
           onClick={() => onNavigate('l3')}
+          ql1="Token 量贩"
+          hot1
+          ql2="沙箱"
+          ql3="Agent 可观测"
+          ql4="GPU"
+          links="four"
         />
         <Band
           no="L04"
@@ -59,6 +73,13 @@ export default function Overview({ onNavigate }) {
           desc="AI 服务器、推理一体机与边缘设备，提供底层算力载体"
           theme="dark"
           onClick={() => onNavigate('l4')}
+          ql1="昇腾"
+          hot1
+          ql2="Nvidia"
+          ql3="AI 服务器"
+          ql4="推理一体机"
+          ql5="边缘算力"
+          links="five"
         />
         <Band
           no="L05"
@@ -67,6 +88,11 @@ export default function Overview({ onNavigate }) {
           desc="数据中心、骨干网络与电力制冷，支撑全栈稳定运行"
           theme="dark"
           onClick={() => onNavigate('l5')}
+          ql1="用电"
+          hot1
+          ql2="网络建设"
+          ql3="IDC"
+          links="three"
         />
       </div>
     </div>
