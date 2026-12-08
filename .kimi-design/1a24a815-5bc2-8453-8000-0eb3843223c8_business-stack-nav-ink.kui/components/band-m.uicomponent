@@ -6,11 +6,19 @@ expose:
   title: {node: bandm.name, field: content}
   en: {node: bandm.en, field: content}
   desc: {node: bandm.desc, field: content}
+  ql1: {node: bandm.ql1.text, field: content}
+  ql2: {node: bandm.ql2.text, field: content}
+  ql3: {node: bandm.ql3.text, field: content}
+  hot1: {node: bandm.ql1.hot, field: visible}
+  hot3: {node: bandm.ql3.hot, field: visible}
+  ql4: {node: bandm.ql4.text, field: content}
+  ql5: {node: bandm.ql5.text, field: content}
+  ql6: {node: bandm.ql6.text, field: content}
 
 root:
   id: bandm.root
   type: frame
-  size: [fill, 100]
+  size: [fill, fill]
   fill: "#FFFFFF14"
   layout: {type: free}
   children:
@@ -24,19 +32,78 @@ root:
       type: frame
       position: [0, 0]
       size: [fill, fill]
-      layout: {type: flex, direction: column, gap: 4, padding: [12, 18]}
+      layout: {type: flex, direction: column, gap: 2, padding: [8, 14]}
       children:
         - id: bandm.head
           type: frame
           size: [fill, hug]
           layout: {type: flex, direction: row, alignItems: baseline, gap: 12}
           children:
-            - {id: bandm.no, type: text, size: [hug, hug], fontFamily: Geist Mono, fontSize: 15, fontWeight: 700, color: "#FFFFFF", content: L00}
-            - {id: bandm.name, type: text, size: [hug, hug], fontFamily: {latin: Inter, ea: MiSans}, fontSize: 19, lineHeight: 26, fontWeight: 600, color: "#FFFFFF", content: 层级名}
-            - {id: bandm.en, type: text, size: [hug, hug], fontFamily: Geist Mono, fontSize: 10, letterSpacing: 2, color: "#9A9AA0", content: LAYER}
+            - {id: bandm.no, type: text, size: [hug, hug], effects: {type: shadow, color: "#000000B3", offset: [0, 0], blur: 8}, fontFamily: Geist Mono, fontSize: 15, fontWeight: 700, color: "#FFFFFF", content: L00}
+            - {id: bandm.name, type: text, size: [hug, hug], effects: {type: shadow, color: "#000000B3", offset: [0, 0], blur: 8}, fontFamily: {latin: Inter, ea: MiSans}, fontSize: 19, lineHeight: 26, fontWeight: 600, color: "#FFFFFF", content: 层级名}
+            - {id: bandm.en, type: text, size: [hug, hug], effects: {type: shadow, color: "#000000B3", offset: [0, 0], blur: 8}, fontFamily: Geist Mono, fontSize: 10, letterSpacing: 2, color: "#9A9AA0", content: LAYER}
             - {id: bandm.spacer, type: frame, size: [fill, 1], fill: "#00000000"}
-            - {id: bandm.enter, type: text, size: [hug, hug], fontFamily: {latin: Inter, ea: MiSans}, fontSize: 13, fontWeight: 600, color: "#FFFFFF", content: 进入}
-            - {id: bandm.arrow, type: line, size: [18, 0], stroke: {color: "#FFFFFF", width: 2, cap: [butt, arrow]}}
+            - {id: bandm.enter, type: text, size: [hug, hug], effects: {type: shadow, color: "#000000B3", offset: [0, 0], blur: 8}, fontFamily: {latin: Inter, ea: MiSans}, fontSize: 13, fontWeight: 600, color: "#FFFFFF", content: 进入}
+            - {id: bandm.arrow, type: line, size: [18, 0], stroke: {color: "#FFFFFF", width: 2, cap: [butt, arrow]}, effects: {type: shadow, color: "#000000B3", offset: [0, 0], blur: 8}}
+        - id: bandm.links
+          type: frame
+          size: [fill, hug]
+          visible: false
+          layout: {type: flex, direction: row, gap: 4, wrap: true}
+          children:
+            - id: bandm.ql1
+              type: frame
+              size: [hug, hug]
+              fill: "#8FA4FF14"
+              stroke: {color: "#8FA4FF59", width: 1, alignment: inside}
+              layout: {type: flex, direction: row, padding: [1, 5]}
+              children:
+                - {id: bandm.ql1.text, type: text, size: [hug, hug], fontFamily: {latin: Inter, ea: MiSans}, fontSize: 9, color: $dark.link, content: LINK}
+                - {id: bandm.ql1.hot, type: svg, position: [-7, -6], size: [8, 8], visible: false, icon: fas:fire-flame-curved, fill: "#FF6B4A", effects: {type: shadow, color: "#000000B3", offset: [0, 0], blur: 3}}
+            - id: bandm.ql2
+              type: frame
+              size: [hug, hug]
+              fill: "#8FA4FF14"
+              stroke: {color: "#8FA4FF59", width: 1, alignment: inside}
+              layout: {type: flex, direction: row, padding: [1, 5]}
+              children:
+                - {id: bandm.ql2.text, type: text, size: [hug, hug], fontFamily: {latin: Inter, ea: MiSans}, fontSize: 9, color: $dark.link, content: LINK}
+            - id: bandm.ql3
+              type: frame
+              size: [hug, hug]
+              fill: "#8FA4FF14"
+              stroke: {color: "#8FA4FF59", width: 1, alignment: inside}
+              layout: {type: flex, direction: row, padding: [1, 5]}
+              children:
+                - {id: bandm.ql3.text, type: text, size: [hug, hug], fontFamily: {latin: Inter, ea: MiSans}, fontSize: 9, color: $dark.link, content: LINK}
+                - {id: bandm.ql3.hot, type: svg, position: [-7, -6], size: [8, 8], visible: false, icon: fas:fire-flame-curved, fill: "#FF6B4A", effects: {type: shadow, color: "#000000B3", offset: [0, 0], blur: 3}}
+            - id: bandm.ql4
+              type: frame
+              size: [hug, hug]
+              visible: false
+              fill: "#8FA4FF14"
+              stroke: {color: "#8FA4FF59", width: 1, alignment: inside}
+              layout: {type: flex, direction: row, padding: [1, 5]}
+              children:
+                - {id: bandm.ql4.text, type: text, size: [hug, hug], fontFamily: {latin: Inter, ea: MiSans}, fontSize: 9, color: $dark.link, content: LINK}
+            - id: bandm.ql5
+              type: frame
+              size: [hug, hug]
+              visible: false
+              fill: "#8FA4FF14"
+              stroke: {color: "#8FA4FF59", width: 1, alignment: inside}
+              layout: {type: flex, direction: row, padding: [1, 5]}
+              children:
+                - {id: bandm.ql5.text, type: text, size: [hug, hug], fontFamily: {latin: Inter, ea: MiSans}, fontSize: 9, color: $dark.link, content: LINK}
+            - id: bandm.ql6
+              type: frame
+              size: [hug, hug]
+              visible: false
+              fill: "#8FA4FF14"
+              stroke: {color: "#8FA4FF59", width: 1, alignment: inside}
+              layout: {type: flex, direction: row, padding: [1, 5]}
+              children:
+                - {id: bandm.ql6.text, type: text, size: [hug, hug], fontFamily: {latin: Inter, ea: MiSans}, fontSize: 9, color: $dark.link, content: LINK}
         - id: bandm.desc
           type: text
           size: [fill, hug]
@@ -44,7 +111,8 @@ root:
           fontSize: 12
           lineHeight: 17
           color: "#9A9AA0"
-          maxLines: 2
+          effects: {type: shadow, color: "#000000B3", offset: [0, 0], blur: 8}
+          maxLines: 1
           textOverflow: ellipsis
           content: 一句话说明
 
@@ -55,3 +123,18 @@ variants:
       bandm.no: {color: $brand.blue}
       bandm.enter: {color: $brand.blue}
       bandm.arrow: {stroke: {color: $brand.blue, width: 2, cap: [butt, arrow]}}
+  links:
+    three:
+      bandm.links: {visible: true}
+    four:
+      bandm.links: {visible: true}
+      bandm.ql4: {visible: true}
+    five:
+      bandm.links: {visible: true}
+      bandm.ql4: {visible: true}
+      bandm.ql5: {visible: true}
+    six:
+      bandm.links: {visible: true}
+      bandm.ql4: {visible: true}
+      bandm.ql5: {visible: true}
+      bandm.ql6: {visible: true}

@@ -10,7 +10,7 @@ export default function MobileFinanceScreen({ onHome, onBack }) {
         <div className="mobile-layer-breadcrumb">
           <span onClick={onHome}>L00 总览</span>
           <span className="mobile-layer-breadcrumb-sep">/</span>
-          <span onClick={onBack}>L01 行业解决方案</span>
+          <span onClick={onBack}>L01 行业地图</span>
           <span className="mobile-layer-breadcrumb-sep">/</span>
           <span className="mobile-layer-breadcrumb-current">金融</span>
         </div>

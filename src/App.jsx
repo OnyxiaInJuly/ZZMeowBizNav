@@ -14,7 +14,7 @@ import MobileAgentsScreen from './screens/mobile/MobileAgentsScreen';
 const layers = {
   l1: {
     no: 'L01',
-    title: '行业解决方案',
+    title: '行业地图',
     en: 'INDUSTRIES',
     desc: '从行业场景出发，将 AI 能力封装为可直接落地的业务解决方案，覆盖金融、政务、医疗、制造、教育与能源六大行业。',
     depth: 'DEPTH 01 / 05',

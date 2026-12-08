@@ -171,7 +171,7 @@ children:
           lineHeight: 44,
           fontWeight: 700,
           color: "#FFFFFF",
-          content: 分层业务导航
+          content: AI智算，所需皆应
         }
       - {
           id: m.ov.en,
@@ -216,56 +216,82 @@ children:
         }
       - id: m.ov.bands
         type: frame
-        position: [ 24, 248 ]
+        position: [ 24, 246 ]
         size: [ 342, hug ]
-        layout: { type: flex, direction: column, gap: 4 }
+        layout: { type: flex, direction: column, gap: 3 }
         children:
           - id: m.band.l1
             type: instance
             source: band-m
-            size: [ fill, 104 ]
+            size: [ fill, 99 ]
             values:
               no: L01
-              title: 行业解决方案
+              title: 行业地图
               en: INDUSTRIES
               desc: 面向金融、政务、医疗、制造、教育、能源等行业的业务解决方案
               current: true
           - id: m.band.l2
             type: instance
             source: band-m
-            size: [ fill, 104 ]
+            size: [ fill, 129 ]
             values:
               no: L02
               title: 智能体解决方案
               en: APPLICATIONS
               desc: Agents、MaaS、APIs 三类应用形态，连接模型能力与业务场景
+              ql1: DSH
+              ql2: WorkBuddy
+              ql3: 豆包工作
+              hot3: true
+              ql4: 千问办公
+              ql5: KIMI
+              ql6: Evomap
+              links: six
           - id: m.band.l3
             type: instance
             source: band-m
-            size: [ fill, 104 ]
+            size: [ fill, 107 ]
             values:
               no: L03
               title: 算力服务
               en: APP INFRA
               desc: 云服务、PaaS 平台与 Agents Infra，承载应用的构建与运行
+              ql1: Token 量贩
+              hot1: true
+              ql2: 沙箱
+              ql3: Agent 可观测
+              ql4: GPU
+              links: four
           - id: m.band.l4
             type: instance
             source: band-m
-            size: [ fill, 104 ]
+            size: [ fill, 129 ]
             values:
               no: L04
               title: 硬件设备
               en: HARDWARE
               desc: AI 服务器、推理一体机与边缘设备，提供底层算力载体
+              ql1: 昇腾
+              hot1: true
+              ql2: Nvidia
+              ql3: AI 服务器
+              ql4: 推理一体机
+              ql5: 边缘算力
+              links: five
           - id: m.band.l5
             type: instance
             source: band-m
-            size: [ fill, 104 ]
+            size: [ fill, 107 ]
             values:
               no: L05
               title: 基础设施
               en: INFRASTRUCTURE
               desc: 数据中心、骨干网络与电力制冷，支撑全栈稳定运行
+              ql1: 用电
+              hot1: true
+              ql2: 网络建设
+              ql3: IDC
+              links: three
 
   - id: screen.m.l1
     type: frame
@@ -316,7 +342,7 @@ children:
               fontFamily: { latin: Inter, ea: MiSans },
               fontSize: 13,
               color: $brand.blue,
-              content: L01 行业解决方案
+              content: L01 行业地图
             }
       - {
           id: m.l1.brand.mark,
@@ -344,7 +370,7 @@ children:
         size: [ 342, hug ]
         values:
           no: L01
-          title: 行业解决方案
+          title: 行业地图
           en: INDUSTRIES
           desc: 从行业场景出发，将 AI 能力封装为可直接落地的业务解决方案，覆盖金融、政务、医疗、制造、教育与能源六大行业。
           depth: DEPTH 01 / 05
@@ -983,7 +1009,7 @@ children:
               fontFamily: { latin: Inter, ea: MiSans },
               fontSize: 13,
               color: $text.secondary,
-              content: L01 行业解决方案
+              content: L01 行业地图
             }
           - {
               id: m.fin.bc.sep2,

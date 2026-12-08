@@ -16,7 +16,7 @@ export default function Overview({ onNavigate }) {
 
       <div className="overview-hero">
         <p className="overview-quote">从业务到算力，一层一世界</p>
-        <h1 className="overview-title">分层业务导航</h1>
+        <h1 className="overview-title">AI智算，所需皆应</h1>
         <span className="overview-en">LAYERED BUSINESS NAVIGATION</span>
         <div className="overview-accent" />
       </div>
@@ -29,7 +29,7 @@ export default function Overview({ onNavigate }) {
       <div className="overview-bands">
         <Band
           no="L01"
-          title="行业解决方案"
+          title="行业地图"
           en="INDUSTRIES"
           desc="面向金融、政务、医疗、制造、教育、能源等行业的业务解决方案"
           theme="dark"

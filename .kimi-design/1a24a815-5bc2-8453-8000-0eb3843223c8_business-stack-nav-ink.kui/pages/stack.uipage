@@ -21,7 +21,7 @@ children:
       fontSize: 36,
       fontWeight: 700,
       color: "#000000",
-      content: L01 行业解决方案详情
+      content: L01 行业地图详情
     }
   - {
       id: note.l2,
@@ -173,7 +173,7 @@ children:
           fontWeight: 700,
           color: "#FFFFFF",
           align: [ right, top ],
-          content: 分层业务导航
+          content: AI智算，所需皆应
         }
       - {
           id: ov.en,
@@ -219,17 +219,17 @@ children:
         }
       - id: ov.bands
         type: frame
-        position: [ 96, 420 ]
+        position: [ 96, 432 ]
         size: [ 1728, hug ]
-        layout: { type: flex, direction: column, gap: 4 }
+        layout: { type: flex, direction: column, gap: 3 }
         children:
           - id: band.l1
             type: instance
             source: band
-            size: [ fill, 128 ]
+            size: [ fill, 100 ]
             values:
               no: L01
-              title: 行业解决方案
+              title: 行业地图
               en: INDUSTRIES
               desc: 面向金融、政务、医疗、制造、教育、能源等行业的业务解决方案
               theme: dark
@@ -243,7 +243,15 @@ children:
               title: 智能体解决方案
               en: APPLICATIONS
               desc: Agents、MaaS、APIs 三类应用形态，连接模型能力与业务场景
+              ql1: DSH
+              ql2: WorkBuddy
+              ql3: 豆包工作
+              hot3: true
+              ql4: 千问办公
+              ql5: KIMI
+              ql6: Evomap
               theme: dark
+              links: six
           - id: band.l3
             type: instance
             source: band
@@ -253,7 +261,13 @@ children:
               title: 算力服务
               en: APP INFRA
               desc: 云服务、PaaS 平台与 Agents Infra，承载应用的构建与运行
+              ql1: Token 量贩
+              hot1: true
+              ql2: 沙箱
+              ql3: Agent 可观测
+              ql4: GPU
               theme: dark
+              links: four
           - id: band.l4
             type: instance
             source: band
@@ -263,7 +277,14 @@ children:
               title: 硬件设备
               en: HARDWARE
               desc: AI 服务器、推理一体机与边缘设备，提供底层算力载体
+              ql1: 昇腾
+              hot1: true
+              ql2: Nvidia
+              ql3: AI 服务器
+              ql4: 推理一体机
+              ql5: 边缘算力
               theme: dark
+              links: five
           - id: band.l5
             type: instance
             source: band
@@ -273,7 +294,12 @@ children:
               title: 基础设施
               en: INFRASTRUCTURE
               desc: 数据中心、骨干网络与电力制冷，支撑全栈稳定运行
+              ql1: 用电
+              hot1: true
+              ql2: 网络建设
+              ql3: IDC
               theme: dark
+              links: three
 
   - id: screen.l1
     type: frame
@@ -325,7 +351,7 @@ children:
               fontSize: 15,
               fontWeight: 600,
               color: $brand.blue,
-              content: L01 行业解决方案
+              content: L01 行业地图
             }
       - {
           id: l1.brand.mark,
@@ -352,7 +378,7 @@ children:
         position: [ 96, 208 ]
         values:
           no: L01
-          title: 行业解决方案
+          title: 行业地图
           en: INDUSTRIES
           desc: 从行业场景出发，将 AI 能力封装为可直接落地的业务解决方案，覆盖金融、政务、医疗、制造、教育与能源六大行业。
           depth: DEPTH 01 / 05
@@ -1011,7 +1037,7 @@ children:
               fontFamily: { latin: Geist Mono, ea: MiSans },
               fontSize: 15,
               color: $text.secondary,
-              content: L01 行业解决方案
+              content: L01 行业地图
             }
           - {
               id: fin.bc.sep2,

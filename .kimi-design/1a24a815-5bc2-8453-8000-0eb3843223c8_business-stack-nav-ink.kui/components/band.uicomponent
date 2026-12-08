@@ -6,6 +6,14 @@ expose:
   title: {node: band.name, field: content}
   en: {node: band.en, field: content}
   desc: {node: band.desc, field: content}
+  ql1: {node: band.ql1.text, field: content}
+  ql2: {node: band.ql2.text, field: content}
+  ql3: {node: band.ql3.text, field: content}
+  hot1: {node: band.ql1.hot, field: visible}
+  hot3: {node: band.ql3.hot, field: visible}
+  ql4: {node: band.ql4.text, field: content}
+  ql5: {node: band.ql5.text, field: content}
+  ql6: {node: band.ql6.text, field: content}
 
 root:
   id: band.root
@@ -33,6 +41,7 @@ root:
           fontSize: 22
           fontWeight: 700
           color: $brand.ink
+          effects: {type: shadow, color: "#000000B3", offset: [0, 0], blur: 10}
           content: L00
         - id: band.namecol
           type: frame
@@ -47,6 +56,7 @@ root:
               lineHeight: 40
               fontWeight: 600
               color: $brand.ink
+              effects: {type: shadow, color: "#000000B3", offset: [0, 0], blur: 10}
               content: 层级名
             - id: band.en
               type: text
@@ -55,16 +65,82 @@ root:
               fontSize: 13
               letterSpacing: 3
               color: $text.secondary
+              effects: {type: shadow, color: "#000000B3", offset: [0, 0], blur: 8}
               content: LAYER
-        - id: band.desc
-          type: text
+        - id: band.content
+          type: frame
           size: [fill, hug]
-          fontFamily: {latin: Inter, ea: MiSans}
-          fontSize: 19
-          color: $text.secondary
-          maxLines: 1
-          textOverflow: ellipsis
-          content: 一句话说明
+          layout: {type: flex, direction: column, gap: 10}
+          children:
+            - id: band.links
+              type: frame
+              size: [fill, hug]
+              visible: false
+              layout: {type: flex, direction: row, gap: 12}
+              children:
+                - id: band.ql1
+                  type: frame
+                  size: [hug, hug]
+                  fill: "#8FA4FF14"
+                  stroke: {color: "#8FA4FF59", width: 1, alignment: inside}
+                  layout: {type: flex, direction: row, padding: [5, 12]}
+                  children:
+                    - {id: band.ql1.text, type: text, size: [hug, hug], fontFamily: {latin: Inter, ea: MiSans}, fontSize: 13, color: $dark.link, content: LINK}
+                    - {id: band.ql1.hot, type: svg, position: [-14, -13], size: [12, 12], visible: false, icon: fas:fire-flame-curved, fill: "#FF6B4A", effects: {type: shadow, color: "#000000B3", offset: [0, 0], blur: 4}}
+                - id: band.ql2
+                  type: frame
+                  size: [hug, hug]
+                  fill: "#8FA4FF14"
+                  stroke: {color: "#8FA4FF59", width: 1, alignment: inside}
+                  layout: {type: flex, direction: row, padding: [5, 12]}
+                  children:
+                    - {id: band.ql2.text, type: text, size: [hug, hug], fontFamily: {latin: Inter, ea: MiSans}, fontSize: 13, color: $dark.link, content: LINK}
+                - id: band.ql3
+                  type: frame
+                  size: [hug, hug]
+                  fill: "#8FA4FF14"
+                  stroke: {color: "#8FA4FF59", width: 1, alignment: inside}
+                  layout: {type: flex, direction: row, padding: [5, 12]}
+                  children:
+                    - {id: band.ql3.text, type: text, size: [hug, hug], fontFamily: {latin: Inter, ea: MiSans}, fontSize: 13, color: $dark.link, content: LINK}
+                    - {id: band.ql3.hot, type: svg, position: [-14, -13], size: [12, 12], visible: false, icon: fas:fire-flame-curved, fill: "#FF6B4A", effects: {type: shadow, color: "#000000B3", offset: [0, 0], blur: 4}}
+                - id: band.ql4
+                  type: frame
+                  size: [hug, hug]
+                  visible: false
+                  fill: "#8FA4FF14"
+                  stroke: {color: "#8FA4FF59", width: 1, alignment: inside}
+                  layout: {type: flex, direction: row, padding: [5, 12]}
+                  children:
+                    - {id: band.ql4.text, type: text, size: [hug, hug], fontFamily: {latin: Inter, ea: MiSans}, fontSize: 13, color: $dark.link, content: LINK}
+                - id: band.ql5
+                  type: frame
+                  size: [hug, hug]
+                  visible: false
+                  fill: "#8FA4FF14"
+                  stroke: {color: "#8FA4FF59", width: 1, alignment: inside}
+                  layout: {type: flex, direction: row, padding: [5, 12]}
+                  children:
+                    - {id: band.ql5.text, type: text, size: [hug, hug], fontFamily: {latin: Inter, ea: MiSans}, fontSize: 13, color: $dark.link, content: LINK}
+                - id: band.ql6
+                  type: frame
+                  size: [hug, hug]
+                  visible: false
+                  fill: "#8FA4FF14"
+                  stroke: {color: "#8FA4FF59", width: 1, alignment: inside}
+                  layout: {type: flex, direction: row, padding: [5, 12]}
+                  children:
+                    - {id: band.ql6.text, type: text, size: [hug, hug], fontFamily: {latin: Inter, ea: MiSans}, fontSize: 13, color: $dark.link, content: LINK}
+            - id: band.desc
+              type: text
+              size: [fill, hug]
+              fontFamily: {latin: Inter, ea: MiSans}
+              fontSize: 19
+              color: $text.secondary
+              maxLines: 1
+              textOverflow: ellipsis
+              effects: {type: shadow, color: "#000000B3", offset: [0, 0], blur: 10}
+              content: 一句话说明
         - id: band.enter
           type: text
           size: [hug, hug]
@@ -72,11 +148,13 @@ root:
           fontSize: 18
           fontWeight: 600
           color: $brand.ink
+          effects: {type: shadow, color: "#000000B3", offset: [0, 0], blur: 10}
           content: 进入
         - id: band.arrow
           type: line
           size: [26, 0]
           stroke: {color: $brand.ink, width: 2, cap: [butt, arrow]}
+          effects: {type: shadow, color: "#000000B3", offset: [0, 0], blur: 8}
 
 variants:
   current:
@@ -88,8 +166,23 @@ variants:
   theme:
     dark:
       band.root:
-        fill: "#FFFFFF0D"
-        stroke: {color: "#00000000", width: [0, 0, 1, 0], alignment: inside}
+        fill: "#0A0A0A80"
+        stroke: {color: "#FFFFFF14", width: [0, 0, 1, 0], alignment: inside}
       band.name: {color: "#FFFFFF"}
-      band.en: {color: "#9A9AA0"}
-      band.desc: {color: "#9A9AA0"}
+      band.en: {color: "#B8B8BE"}
+      band.desc: {color: "#B8B8BE"}
+  links:
+    three:
+      band.links: {visible: true}
+    four:
+      band.links: {visible: true}
+      band.ql4: {visible: true}
+    five:
+      band.links: {visible: true}
+      band.ql4: {visible: true}
+      band.ql5: {visible: true}
+    six:
+      band.links: {visible: true}
+      band.ql4: {visible: true}
+      band.ql5: {visible: true}
+      band.ql6: {visible: true}

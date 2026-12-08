@@ -16,7 +16,7 @@ export default function MobileOverview({ onNavigate }) {
 
       <div className="mobile-overview-hero">
         <p className="mobile-overview-quote">从业务到算力，一层一世界</p>
-        <h1 className="mobile-overview-title">分层业务导航</h1>
+        <h1 className="mobile-overview-title">AI智算，所需皆应</h1>
         <span className="mobile-overview-en">LAYERED BUSINESS NAVIGATION</span>
         <div className="mobile-overview-accent" />
       </div>
@@ -27,7 +27,7 @@ export default function MobileOverview({ onNavigate }) {
       </div>
 
       <div className="mobile-overview-bands">
-        <BandM no="L01" title="行业解决方案" en="INDUSTRIES" desc="面向金融、政务、医疗、制造、教育、能源等行业的业务解决方案" current onClick={() => onNavigate('l1')} />
+        <BandM no="L01" title="行业地图" en="INDUSTRIES" desc="面向金融、政务、医疗、制造、教育、能源等行业的业务解决方案" current onClick={() => onNavigate('l1')} />
         <BandM no="L02" title="智能体解决方案" en="APPLICATIONS" desc="Agents、MaaS、APIs 三类应用形态，连接模型能力与业务场景" onClick={() => onNavigate('l2')} />
         <BandM no="L03" title="算力服务" en="APP INFRA" desc="云服务、PaaS 平台与 Agents Infra，承载应用的构建与运行" onClick={() => onNavigate('l3')} />
         <BandM no="L04" title="硬件设备" en="HARDWARE" desc="AI 服务器、推理一体机与边缘设备，提供底层算力载体" onClick={() => onNavigate('l4')} />
